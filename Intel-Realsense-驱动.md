@@ -5,7 +5,7 @@
 
 ２. 直接安装：`sudo apt-get install 'ros-*-realsense-camera'`　　
 
-_注意：最好要求内核为4.12以上_　　　
+_注意：最好要求内核为4.12以上_　　
 　　　
 **获得点云图像topic使用`roslaunch realsense_camera sr300_nodelet_rgbd.launch`**　　　
 
