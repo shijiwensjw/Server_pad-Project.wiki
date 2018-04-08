@@ -16,3 +16,5 @@
 
 > target_link_libraries(mytest ${MPI_LIBRARIES})
 > 
+
+[https://www.jianshu.com/p/bef30ce2b1de](https://www.jianshu.com/p/bef30ce2b1de)
